@@ -1,6 +1,6 @@
 abstra~=2.3.9
 beautifulsoup4~=4.12.2
-docxtpl~=0.16.7
+docform>=1.1.0
 google-api-python-client~=2.102.0
 google-auth~=2.23.3
 google-auth-httplib2~=0.1.1

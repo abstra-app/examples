@@ -3,7 +3,7 @@ import pandas as pd
 
 from abstra.forms import *
 from zipfile import ZipFile
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 # This form tries to access files in this workspace's file system. To make this form work, add a file with this name to your workspace's file system in the sidebar.
 doc = DocxTemplate("files/certificate.docx")
