@@ -2,7 +2,7 @@ import zipfile
 import pandas as pd
 
 from abstra.forms import *
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 Page().display(

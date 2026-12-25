@@ -1,6 +1,6 @@
 pandas
 plotly
 numpy
-docxtpl==0.16.7
+docform>=1.1.0
 python-dotenv
 abstra==1.29.5
